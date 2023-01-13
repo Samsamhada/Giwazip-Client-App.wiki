@@ -1,5 +1,5 @@
 - `ViewController` 안의 요소들은 `Property`, `View`, `Life Cycle`, `Method` 순으로 작성한다.
-- `ViewController`의 `View`는 아래와 같은 형식으로 작성한다.
+- `ViewController`의 `View`는 아래와 같은 형식으로 작성한다. (단, `SnapKit` 사용시 `translatesAutoresizingMaskIntoConstraints`는 생략될 수 있다.)
 ```swift
 let view: UIView = {
     $0.translatesAutoresizingMaskIntoConstraints = false
@@ -55,6 +55,49 @@ final class ViewController: UIViewController {
 
     private func layout() {
        button.topAnchor.constraint(view.topAnchor, constraint: 30).isActive = true
+    }
+...
+}
+
+// MARK: - UICollectionViewDelegate
+
+extension ViewController {
+
+}
+
+```
+
+## BaseViewController를 상속받고 SnapKit 사용중일 때, ViewController 예시
+```swift
+import UIKit
+
+import SnapKit
+
+final class ViewController: BaseViewController {
+
+    // MARK: - Property
+
+    private let text: String = ""
+    private let isShowing: Bool = true
+
+    // MARK: - View
+
+    private lazy var button: UIButton = {
+        return $0
+    }(UIButton())
+
+    // MARK: - Method
+
+    override func attribute() {
+        // 배경위에 올리는 요소들 (배경색, 버튼 등)
+        view.background = .white
+    }
+
+    override func layout() {
+        view.addSubView(button)
+        button.snp.makeConstraints { make in
+            make.top.equalToSuperView().offset(30)
+        }
     }
 ...
 }
