@@ -5,7 +5,7 @@
 |2|[Swift Code Convention](Swift-Code-Convention)|Swift 코드에 관한 컨벤션입니다.|2023.01.13 (금) 14:01|
 |3|[Scrum & Retrospective Convention](Scrum-&-Retrospective-Convention)|데일리 스크럼과 스프린트 회고에 관한 컨벤션입니다.|2022.09.19 (월) 19:57|
 |4|[Sprint Convention](Sprint-Convention)|스프린트에 관한 컨벤션입니다.|2022.10.24 (월) 12:16|
-|5|[Issue Convention](Issue-Convention)|이슈 생성에 관한 컨벤션입니다.|2022.10.17 (월)|
+|5|[Issue Convention](Issue-Convention)|이슈 생성에 관한 컨벤션입니다.|2023.01.13 (금) 14:04|
 |6|[Branch Convention](Branch-Convention)|브랜치에 관한 컨벤션입니다.|2022.10.17 (월)|
 |7|[Commit Convention](Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|2022.08.26 (금)|
 |8|[Pull Request Convention](Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|2022.10.17 (월)|
