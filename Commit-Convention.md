@@ -24,5 +24,5 @@
 |Rename📝|파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우||pencil|
 |Remove🔥|파일을 삭제하는 작업만 수행한 경우||fire|
 |Chore🔧|src 또는 테스트 파일을 수정하지 않는 기타 변경사항||wrench|
-|Wip🚧|아직 진행 중인 작업||construction|
+|Wip🚧|아직 진행 중인 작업|하나의 PR이 너무 커지는 것을 방지하기 위해 나눠서 올리는 경우|construction|
 |!HOTFIX🚑|급하게 치명적인 버그를 고쳐야 하는 경우||ambulance|
