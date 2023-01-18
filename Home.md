@@ -7,7 +7,7 @@
 |4|[Iteration Convention](Iteration-Convention)|이터레이션에 관한 컨벤션입니다.|2023.01.14 (토) 22:50|
 |5|[Issue Convention](Issue-Convention)|이슈 생성에 관한 컨벤션입니다.|2023.01.13 (금) 14:04|
 |6|[Branch Convention](Branch-Convention)|브랜치에 관한 컨벤션입니다.|2023.01.13 (금) 14:04|
-|7|[Commit Convention](Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|2023.01.18 (수) 12:50|
+|7|[Commit Convention](Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|2023.01.18 (수) 12:51|
 |8|[Pull Request Convention](Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|2023.01.16 (월) 13:46|
 |9|[Code Review Convention](Code-Review-Convention)|코드 리뷰 문화에 관한 컨벤션입니다.|2022.10.23 (일) 23:30|
 |10|[ViewController Convention](ViewController-Convention)|뷰컨트롤러 작성방법에 관한 컨벤션입니다.|2023.01.13 (금) 14:12|
