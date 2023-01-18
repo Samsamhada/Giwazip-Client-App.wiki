@@ -1,6 +1,6 @@
-# Code Layout
+# 1. Code Layout
 
-## 들여쓰기 및 띄어쓰기
+## 1-1. 들여쓰기 및 띄어쓰기
 
 - 들여쓰기에는 tab 혹은 4칸의 space를 사용한다
 
@@ -10,7 +10,7 @@
   let userAgeDictionary: [String: Int]
   ```
 
-## 줄바꿈
+## 1-2 .줄바꿈
 
 - 한 줄에 길이가 99자를 초과하는 경우, 줄바꿈한다.
   - Xcode에서 `Preferences` - `Text Editing` - `Display`의 `Page guide at column` 옵션을 체크하고 99자로 설정하면 편리하게 관리할 수 있다.
@@ -60,7 +60,7 @@ UIView.animate(
 )
 ```
 
-## 빈 줄
+## 1-3. 빈 줄
 
 - 빈 줄에는 공백이 포함되지 않도록 한다.
 - 모든 파일은 빈 줄로 끝나도록 한다.
@@ -80,7 +80,7 @@ override func menuButtonDidTap() {
 }
 ```
 
-## import
+## 1-4. import
 
 - 모듈 `import`는 알파벳 순으로 정렬한다. 내장 프레임워크를 먼저 import하고, 빈 줄로 구분하여 서드파티 프레임워크를 import한다.
 
@@ -96,14 +96,14 @@ import Then
 import URLNavigator
 ```
 
-# 네이밍
+# 2. 네이밍
 
-## 클래스 및 구조체
+## 2-1. 클래스 및 구조체
 
 - 클래스 및 구조체의 이름에는 `PascalCase(UpperCamelCase)`를 사용한다.
 - 클래스 및 구조체의 이름에는 접두사(prefix)를 붙이지 않는다.
 
-## 함수
+## 2-2. 함수
 
 - 함수 이름에는 `camelCase(lowerCamelCase)`를 사용한다.
 - 함수 이름 앞에는 `get`, `set`을 사용하지 않는다.
@@ -116,7 +116,7 @@ import URLNavigator
   - `did`는 특정 행위가 일어난 직후를 의미한다.
 
 
-## 변수 및 상수
+## 2-3. 변수 및 상수
 
 - 변수 및 상수의 이름에는 `camelCase(lowerCamelCase)`를 사용한다.
 
@@ -154,7 +154,7 @@ var show: Bool
 
 
 
-## 열거형
+## 2-4. 열거형
 
 - enum의 이름에는 `PascalCase(UpperCamelCase)`를 사용한다.
 - enum의 각 case에는 `camelCase(lowerCamelCase)`를 사용한다.
@@ -167,7 +167,7 @@ enum Color {
 }
 ```
 
-## 약어
+## 2-5. 약어
 
 - 약어는 사용하지 않는다.
 
@@ -189,7 +189,7 @@ let websiteUrl: URL?
 let URLString: String?
 ```
 
-## 클로저
+## 2-6. 클로저
 
 - 파라미터와 리턴 타입이 없는 Closure 정의시에는 `() -> Void` 사용한다.
 
@@ -264,7 +264,7 @@ Button(action: {
 })
 ```
 
-## 클래스와 구조체
+## 2-7. 클래스와 구조체
 
 - 클래스와 구조체 내부에서는 `self`를 명시적으로 사용한다.
 - 구조체를 생성할 때에는 Swift 구조체 생성자를 사용한다.
@@ -281,7 +281,7 @@ let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
 let frame = CGRectMake(0, 0, 100, 100)
 ```
 
-## 타입
+## 2-8. 타입
 
 - `Array<T>`와 `Dictionary<T: U>`보다는 `[T]`, `[T: U]`를 사용한다.
 
@@ -299,7 +299,7 @@ var messages: Array<String>?
 var names: Dictionary<Int: String>?
 ```
 
-# 주석
+# 3. 주석
 
 - 주석 내용을 입력할 때에는 `//` 뒤에 공백을 한 칸 입력한다.
 - `MARK: -`를 사용해서 연관된 코드를 구분짓고, `MARK: -` 구문 위와 아래에 공백을 넣는다.
@@ -328,7 +328,7 @@ override func menuButtonDidTap() {
 }
 ```
 
-## 문서화 주석
+## 3-1. 문서화 주석
 
 - 변수, 상수, 클래스, 메서드, 함수, 열거형 등을 설명할 경우 마크업 문법에 따라 주석을 작성하면 다른 프로그래머가 '퀵헬프'를 통해 해당 내용을 확인할 수 있다. (`command` + `option` + `/`)
 - 한 줄 문서화 주석은 `///`를 사용한다.
@@ -373,7 +373,7 @@ extension Image: ViewModifier {
 <img width="505" alt="스크린샷 2022-08-04 21 30 15" src="https://user-images.githubusercontent.com/81027256/183239280-89cf88c5-90e8-4840-9a48-be8f8c3c1cb1.png">
 
 
-# 프로그래밍 권장사항
+# 4. 프로그래밍 권장사항
 
 - 가능하다면 변수를 정의할 때 초기화하도록 한다.
 
