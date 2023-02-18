@@ -6,6 +6,13 @@ let view: UIView = {
     return $0
 }(UIView())
 ```
+- 예외적으로 `UICollectionView`의 경우 아래와 같이 작성한다.
+```swift
+let collectionView: UICollectionView = {
+    let collectionView = UICollectionView(frame: .zero, collectionViewLayout: UICollectionViewFlowLayout())
+    return collectionView
+}()
+```
 - `Life Cycle` 내부에는 최소한의 코드만 작성한다.
 - `ViewController` 안에 뷰를 배치하는 것은 `attribute`, 뷰들을 꾸미는 것은 `layout`이라는 `Method` 안에 작성한다.
 - text를 사용할 수 있는 뷰들은 선언시 반드시 .text 요소를 초기화시킨다.
