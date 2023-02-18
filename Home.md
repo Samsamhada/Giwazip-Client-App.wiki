@@ -10,5 +10,5 @@
 |7|[Commit Convention](Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|2023.01.18 (수) 12:51|
 |8|[Pull Request Convention](Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|2023.01.16 (월) 13:46|
 |9|[Code Review Convention](Code-Review-Convention)|코드 리뷰 문화에 관한 컨벤션입니다.|2022.10.23 (일) 23:30|
-|10|[ViewController Convention](ViewController-Convention)|뷰컨트롤러 작성방법에 관한 컨벤션입니다.|2023.01.13 (금) 14:12|
+|10|[ViewController Convention](ViewController-Convention)|뷰컨트롤러 작성방법에 관한 컨벤션입니다.|2023.02.18 (토) 12:46|
 |11|[Resource Convention](Resource-Convention)|리소스에 관한 컨벤션입니다.|2023.01.14 (토) 22:44|
